@@ -1,28 +1,41 @@
 # Freddie Philpot
 
-I’m a Year 12 student studying Maths, Further Maths and Physics. I build software and run a Linux homelab because I’m interested in how applications are built, deployed and secured. I’m aiming for a cyber security degree apprenticeship.
+I’m a Year 12 student studying Maths, Further Maths and Physics, with interests in software engineering, cybersecurity and infrastructure.
 
-[**Portfolio**](https://freddiephilpot.dev) · [**LinkedIn**](https://www.linkedin.com/in/freddiephilpot/) · [**Email**](mailto:contact@freddiephilpot.dev)
+[Portfolio](https://freddiephilpot.dev) · [LinkedIn](https://www.linkedin.com/in/freddiephilpot/) · [Email](mailto:contact@freddiephilpot.dev)
 
-## Featured project
+## Featured projects
 
-### [Markup](https://github.com/pphilfre/markup)
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/markup-dark.svg">
+    <img src="./assets/markup-light.svg" alt="Markup" width="1000">
+  </picture>
+</h3>
 
-A keyboard-first workspace for linked Markdown notes, tasks and diagrams. I built it to work offline as well as with cloud sync, and to support local files on desktop.
+A keyboard-first workspace for Markdown notes, tasks and diagrams, with offline editing, cloud sync and a native desktop app.
 
-The web app supports **Convex or PostgreSQL** for cloud storage. The **Tauri** desktop app can mirror notes to a local folder.
+[Repository](https://github.com/pphilfre/markup)
 
-`TypeScript` · `Next.js` · `Tauri`
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinet-dark.svg">
+    <img src="./assets/kinet-light.svg" alt="Kinet" width="1000">
+  </picture>
+</h3>
 
-## More projects
+A visual animation editor for Manim and Python, with a visual canvas, keyframe timeline and integrated Python editor.
 
-| Project | What I built |
+[Repository](https://github.com/pphilfre/Kinet) · [Website](https://trykinet.com) · [Documentation](https://docs.trykinet.com) · [Launch video](https://youtu.be/Aihg0s6L1g8)
+
+## Other projects
+
+| Project | Description |
 | --- | --- |
-| [**Glyph**](https://github.com/pphilfre/glyph) | A Markdown and maths publisher with private drafts. Convex checks note ownership server-side, and unpublishing disables future reads through the public link. Built with Next.js, Convex and Clerk. |
-| [**Waypoint**](https://github.com/pphilfre/waypoint) | A private tracker for companies, opportunities, applications and deadlines. Built with React, TanStack Start, Convex and WorkOS AuthKit. |
-| [**Dispatch**](https://github.com/pphilfre/mail) | A SwiftUI email client for iOS 26+ with Gmail support. I use GitHub Actions on macOS to build and test it while developing on Windows. |
+| [Glyph](https://github.com/pphilfre/glyph) | Markdown and mathematical publishing |
+| [Dispatch](https://github.com/pphilfre/mail) | Native SwiftUI email client for iOS |
 
-## Homelab and experience
+## Infrastructure and experience
 
-- **Homelab.** I run Docker Compose services on Proxmox and Oracle Cloud Linux systems. I use the lab to practise troubleshooting DNS and routing, managing remote access and reading logs. My first planned investigation is a write-up on tracing failed SSH sign-ins through Linux logs.
-- **Tesco Head Office.** Across two work experience placements, I shadowed IT operations, software engineering and security operations teams. I saw how teams review, test and deploy changes and got an introduction to SOC workflows.
+- **Linux homelab.** I use Proxmox, Docker and Oracle Cloud to explore networking, cloud infrastructure and cybersecurity.
+- **Tesco Head Office.** Two work experience placements across IT operations, software engineering and security operations.
