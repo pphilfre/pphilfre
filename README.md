@@ -7,21 +7,21 @@ I’m a Year 12 student studying Maths, Further Maths and Physics, with interest
 ## Featured projects
 
 <h3>
-  <picture>
+  <a href="https://markup.freddiephilpot.dev"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/markup-dark.svg">
     <img src="./assets/markup-light.svg" alt="Markup" width="1000">
-  </picture>
+  </picture></a>
 </h3>
 
 A keyboard-first workspace for Markdown notes, tasks and diagrams, with offline editing, cloud sync and a native desktop app.
 
-[Repository](https://github.com/pphilfre/markup)
+[Repository](https://github.com/pphilfre/markup) · [Website](https://markup.freddiephilpot.dev) · [Desktop downloads](https://github.com/pphilfre/markup/releases)
 
 <h3>
-  <picture>
+  <a href="https://trykinet.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kinet-dark.svg">
     <img src="./assets/kinet-light.svg" alt="Kinet" width="1000">
-  </picture>
+  </picture></a>
 </h3>
 
 A visual animation editor for Manim and Python, with a visual canvas, keyframe timeline and integrated Python editor.
